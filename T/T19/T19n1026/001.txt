@@ -54,9 +54,9 @@ T19n1026_p0726b27║行。』
 T19n1026_p0726b28║「第一，採集妙華，以陀羅尼加持七遍，散布壇
 T19n1026_p0726b29║上供養如來。陀羅尼曰：
 T19n1026_p0726c01║「na　maḥ　sa　ttha　ya　tā　a　nu　ka　ta　pra　
-T19n1026_p0726c02║曩　謨　薩　怛他(二合)　耶　埵　阿　耨　羯　多　跛　
-T19n1026_p0726c03║　ti　ṣṭi　te　pū　ṣpa　ke　tme　ta　
-T19n1026_p0726c04║羅　底　瑟恥(二合)　帝　布　數波　罽　答迷　怛　
+T19n1026_p0726c02║曩　謨　薩　怛他(二合)　耶　埵　阿　耨　羯　多　跛羅　
+T19n1026_p0726c03║ti　ṣṭi　te　pū　ṣpa　ke　tme　ta　
+T19n1026_p0726c04║底　瑟恥(二合)　帝　布　數波　罽　答迷　怛　
 T19n1026_p0726c05║thā　ga　tā　ya　saṃ　mya　ksa　bu　ddhā　ya　ta　dya　
 T19n1026_p0726c06║他　蘖　多　耶　三　藐　三　母　馱　耶　怛　儞也(二合)　
 T19n1026_p0726c07║thā　pū　ṣpe　pū　ṣpe　su　pū　ṣpe　
@@ -68,9 +68,9 @@ T19n1026_p0726c12║法界身，先當歸命。作如是言：
 T19n1026_p0726c13║「na　mo　da　śā　dhaḥ　kṣo　rthi　ya　da　
 T19n1026_p0726c14║曩　謨　捺　闍　溺　崛芻(二合)　悉底(二合)　耶　捺　
 T19n1026_p0726c15║va　sa　rva　ta　thā　ga　ta　naṃ　va　nde　ra　tna　
-T19n1026_p0726c16║嚩(平)　薩　嚩　怛　他　蘖　多　難　滿　泥(上)　囉　怛　
-T19n1026_p0726c17║　tra　yaṃ　śu　vaṃ　a　kṣo　bhya　a　mi　
-T19n1026_p0726c18║曩(二合)　怛羅(二合)　演　輸　梵　阿　閦　鞞　阿　彌　
+T19n1026_p0726c16║嚩(平)　薩　嚩　怛　他　蘖　多　難　滿　泥(上)　囉　怛曩(二合)　
+T19n1026_p0726c17║tra　yaṃ　śu　vaṃ　a　kṣo　bhya　a　mi　
+T19n1026_p0726c18║怛羅(二合)　演　輸　梵　阿　閦　鞞　阿　彌　
 T19n1026_p0726c19║tā　bha　sya　bha　ga　vaṃ　ā　ryā　va　ru　
 T19n1026_p0726c20║陀　畔　差(子阿反)　薄　伽　梵　阿　哩也(引)　嚩　嚕　
 T19n1026_p0726c21║ki　te　śca　rā　ya　gu　ru　

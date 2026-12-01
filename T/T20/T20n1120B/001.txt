@@ -2,14 +2,14 @@ T20n1120Bp0520b01║
 T20n1120Bp0520b02║No. 1120B
 T20n1120Bp0520b03║勝初瑜伽儀軌真言
 T20n1120Bp0520b04║
-T20n1120Bp0520b05║◇oṃsarvayogacitnamutmadami
+T20n1120Bp0520b05║◇om̐sarvayogacitnamutmadami
 T20n1120Bp0520b06║vajraṃjaliṃ　　　vajravanva
 T20n1120Bp0520b07║vajravanvatraṭ　vajraveśaaḥ
 T20n1120Bp0520b08║vajramuṣṭivaṃ　　suratrastvaṃ
 T20n1120Bp0520b09║oṃbhuḥkhaṃ　　　　vajrasatva
 T20n1120Bp0520b10║vajraratna　　　vajradharmma
 T20n1120Bp0520b11║vajrakarmma
-T20n1120Bp0520b12║oṃvajramālābhipiṃca
+T20n1120Bp0520b12║om̐vajramālābhipiṃca
 T20n1120Bp0520b13║vajrakuṣyahoḥ
 T20n1120Bp0520b14║sarvakuruyathāsukhaṃ
 T20n1120Bp0520b15║hūṃ
@@ -33,7 +33,7 @@ T20n1120Bp0520c03║vaṃvajriṇismararaṭ
 T20n1120Bp0520c04║hoḥvajrakameśvaritrāṃ
 T20n1120Bp0520c05║hevajraratiḥ
 T20n1120Bp0520c06║mahāratavajrihoḥ
-T20n1120Bp0520c07║oṃvajralocane
+T20n1120Bp0520c07║om̐vajralocane
 T20n1120Bp0520c08║mahāśīvajrihīḥ
 T20n1120Bp0520c09║herativajravilāsinitraṭ
 T20n1120Bp0520c10║herativajrahāsehaha
@@ -51,8 +51,8 @@ T20n1120Bp0520c21║ghupraṇataḥ
 T20n1120Bp0520c22║mahāsukhamahāragagamahāvajrama
 T20n1120Bp0520c23║hādhanamahājñānama◇◇◇vajrasa
 T20n1120Bp0520c24║tvādyasiddhyama◇◇◇
-T20n1120Bp0520c25║huṃ
-T20n1120Bp0520c26║oṃkarumukhaṃ◇sarvadharmmadamadaya
+T20n1120Bp0520c25║hum̐
+T20n1120Bp0520c26║om̐karumukhaṃ◇sarvadharmmadamadaya
 T20n1120Bp0520c27║ḍatvaṃnatvataparamādyamahāsatvama
 T20n1120Bp0520c28║hāratamahāratisasaṃtabhadrasarvā
 T20n1120Bp0520c29║tmāvajragartvāpatepatevittasatvasa
@@ -77,10 +77,10 @@ T20n1120Bp0521a18║heśvaraākāśānaṃtyanibhyovaisarvabu
 T20n1120Bp0521a19║ddhamahālayavibhūtiśrīvihorājasa
 T20n1120Bp0521a20║rvaśāparipūra◇◇◇stestunamaste
 T20n1120Bp0521a21║stunamastuna◇◇◇◇◇◇◇◇◇
-T20n1120Bp0521a22║dmāmivajrasatvādyasiddhamaṃoṃkyatovaḥ
+T20n1120Bp0521a22║dmāmivajrasatvādyasiddhamaṃom̐kyatovaḥ
 T20n1120Bp0521a23║sarvasatvārthasiddhirdattāyathāḍagāga
 T20n1120Bp0521a24║cchadhvaṃbuddhaviṣayaṃḥpurāgamanāyatu
-T20n1120Bp0521a25║◇◇◇◇oṃvajrasatvasuḥ
+T20n1120Bp0521a25║◇◇◇◇om̐vajrasatvasuḥ
 T20n1120Bp0521a26║大治三年七月十一日於金剛峯寺書了
 T20n1120Bp0521a27║　　　　　　　　　請來梵本也
 T20n1120Bp0521a28║　　　　　　　　一交了

@@ -96,7 +96,7 @@ T18n0877_p0332b19║　「oṃ　va　jra　saṃ　ma　ja　jaḥ　svā　hā
 T18n0877_p0332b20║金剛請　唵　跋　日囉　三　漫　若　若　莎　訶　
 T18n0877_p0332b21║　「oṃ　va　jra　a　ya　hi　jaḥ　svā　hā　
 T18n0877_p0332b22║金剛鉤　唵　跋　日囉　阿　夜　兮　若　莎　訶　
-T18n0877_p0332b23║　「oṃ　va　jra　a　hi　hūṃ　hūṃ　svā　
+T18n0877_p0332b23║　「oṃ　va　jra　a　hi　hūm̐　hūṃ　svā　
 T18n0877_p0332b24║金剛索　唵　跋　日囉　阿　奚　吽　吽　莎　
 T18n0877_p0332b25║hā　
 T18n0877_p0332b26║訶　
@@ -176,7 +176,7 @@ T18n0877_p0333b09║　「oṃ　va　jra　ka　rmma　svā　hā　
 T18n0877_p0333b10║金剛宮　唵　跋　日囉　羯　摩　莎　訶　
 T18n0877_p0333b11║　「oṃ　va　jra　vi　spho　ra　da　ra　
 T18n0877_p0333b12║金剛城　唵　跋　日囉　弭　塞普　羅　捺　羅　
-T18n0877_p0333b13║kṣa　svā　hā　hūṃ　
+T18n0877_p0333b13║kṣa　svā　hā　hūm̐　
 T18n0877_p0333b14║乞沙　唬吽　莎　訶　
 T18n0877_p0333b15║　「va　jra　oṃ　ki　ra　hūṃpha　ṭ　svā　
 T18n0877_p0333b16║金剛𣐍　唵　跋　日囉　枳　羅　唬吽　泮　莎　
@@ -264,7 +264,7 @@ T18n0877_p0334b07║　「oṃ　va　jra　tma　ko　haṃ　svā　hā　
 T18n0877_p0334b08║金剛埵　唵　跋　日囉　怛摩　句　痕　莎　訶　
 T18n0877_p0334b09║　「oṃ　va　jra　ja　ga　ri　svā　hā　
 T18n0877_p0334b10║金剛山　唵　跋　日囉　若　蘗　里　莎　訶　
-T18n0877_p0334b11║　「oṃ　va　jra　ki　ri　kiri　hūṃ　
+T18n0877_p0334b11║　「oṃ　va　jra　ki　ri　kiri　hūm̐　
 T18n0877_p0334b12║金剛忿怒王　唵　跋　日囉　枳　里　枳里　唬吽　
 T18n0877_p0334b13║svā　hā　
 T18n0877_p0334b14║莎　訶　
@@ -312,9 +312,9 @@ T18n0877_p0334c25║　「oṃ　va　jra　gi　ddho　gi　ddhe　hūṃ　sv�
 T18n0877_p0334c26║金剛子　唵　跋　日囉　擬　提　擬　提　吽　莎　
 T18n0877_p0334c27║hā　
 T18n0877_p0334c28║訶　
-T18n0877_p0334c29║　「oṃ　va　jra　ha　ha　ha　hūṃ　hūṃ　
+T18n0877_p0334c29║　「oṃ　va　jra　ha　ha　ha　hūm̐　hūm̐　
 T18n0877_p0334c30║金剛姥　唵　跋　日羅　呵　呵　呵　唬吽　唬　
-T18n0877_p0335a01║hūṃ　svā　hā　
+T18n0877_p0335a01║hūm̐　svā　hā　
 T18n0877_p0335a02║吽　莎　訶」　
 T18n0877_p0335a03║佛告金剛密菩薩摩訶薩：「說此金剛尊悉地
 T18n0877_p0335a04║印契及密言字，住大寂靜、遠離一切心，於

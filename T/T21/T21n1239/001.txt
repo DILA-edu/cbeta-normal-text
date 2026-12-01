@@ -167,7 +167,7 @@ T21n1239_p0189a28║耶　𠰢　婆　羅　摩　耶　𠰢　速　佉　速�
 T21n1239_p0189a29║kha　svā　hā　ma　hā　ya　kṣa　svā　hā　ga　
 T21n1239_p0189a30║佉　娑婆　訶　摩　訶　藥　叉　娑婆　訶　伽　
 T21n1239_p0189b01║
-T21n1239_p0189b02║ga　ra　ga　ga　ra　hūṃ　phaṭ　hūṃ　phaṭ　
+T21n1239_p0189b02║ga　ra　ga　ga　ra　hūm̐　phaṭ　hūm̐　phaṭ　
 T21n1239_p0189b03║伽　羅　伽　伽　羅　呼吽　𠰢　呼吽　𠰢　
 T21n1239_p0189b04║ma　ṇi　bha　ndra　ya　phaṭ　na　ra　yaṃ　ya　
 T21n1239_p0189b05║摩　尼　跋　陀羅　野　𠰢　那　羅　延　耶　
@@ -195,7 +195,7 @@ T21n1239_p0189b26║ca　paca　va　la　vala　va　jra　
 T21n1239_p0189b27║柘　鉢柘勅勅勅勅　婆　羅　婆羅　跋　折羅　
 T21n1239_p0189b28║ha　ṭa　haṭa　phaṭ　svā　hā　svā　hā　
 T21n1239_p0189b29║荷　吒　荷吒　𠰢　莎　訶吞攝　娑婆　訶　
-T21n1239_p0189c01║a　ṭa　aṭa　a　ha　aha　hūṃ　khaṃ　hūṃkhaṃ　ca　
+T21n1239_p0189c01║a　ṭa　aṭa　a　ha　aha　hūm̐　khaṃ　hūm̐khaṃ　ca　
 T21n1239_p0189c02║阿　吒　阿吒　阿　呵　阿呵　吽　欠　吽欠　斫　
 T21n1239_p0189c03║kra　hu　te　va　jra　　va　va　va　
 T21n1239_p0189c04║羯羅　護　帝　跋　折羅　力力力力　跋　跋　跋　
@@ -224,7 +224,7 @@ T21n1239_p0189c26║ṭa　ṭa　ṭa　ṭa　　va　va　va　va　hūṃ　
 T21n1239_p0189c27║吒　吒　吒　吒　勅勅勅勅　縛　縛　縛　縛　吽　
 T21n1239_p0189c28║hūṃ　hūṃ　hūṃ　ye　ye　ye　ye　phaṭ　phaṭ　phaṭ　phaṭ　
 T21n1239_p0189c29║吽　吽　吽　曳　曳　曳　曳　𠰢　𠰢　𠰢　𠰢　
-T21n1239_p0190a01║kha　kha　kha　kha　　ye　a　ṭa　va　ku　ya　hūṃ　
+T21n1239_p0190a01║kha　kha　kha　kha　　ye　a　ṭa　va　ku　ya　hūm̐　
 T21n1239_p0190a02║佉　佉　佉　佉　火急　曳　阿　吒　薄　俱　耶　吽　
 T21n1239_p0190a03║phaṭ　
 T21n1239_p0190a04║𠰢吒」　

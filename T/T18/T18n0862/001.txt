@@ -25,7 +25,7 @@ T18n0862_p0189c17║方阿閦如來　南無南方寶生如來　南無
 T18n0862_p0189c18║西方觀自在王如來　南無北方不空成就
 T18n0862_p0189c19║如來
 T18n0862_p0189c20║「南無普賢金剛薩埵等盡虛空遍法界微塵
-T18n0862_p0189c21║剎土中帝綱重重三際一切菩薩摩訶薩。」
+T18n0862_p0189c21║剎土中帝網重重三際一切菩薩摩訶薩。」
 T18n0862_p0189c22║次復心念此密語護持諸弟子。密語曰：「（二）
 T18n0862_p0189c23║唵（引）（一）　摩訶（引）襪日囉（二合）迦（去）襪遮嚩日哩（二
 T18n0862_p0189c24║合）矩嚧襪日囉（二合）𮧬日囉（二合）菡（引）」次加
@@ -261,33 +261,33 @@ T18n0862_p0192c01║「如是，梵文句義後之增加，然傳寫久間闕
 T18n0862_p0192c02║句義，或唯有梵脫漢譯，待復挍善本。」　豐
 T18n0862_p0192c03║山　總持院沙門快道識
 T18n0862_p0192c04║
-T18n0862_p0192c05║oṃmahāvajrakāvacavajrikuravajrava
+T18n0862_p0192c05║（一）oṃmahāvajrakāvacavajrikuravajrava
 T18n0862_p0192c06║johaṃ
-T18n0862_p0192c07║oṃmahāvajrakāvacavajrikuruvajrava
+T18n0862_p0192c07║（二）oṃmahāvajrakāvacavajrikuruvajrava
 T18n0862_p0192c08║jrehaṃ
-T18n0862_p0192c09║oṃvajragaddhegaḥ
-T18n0862_p0192c10║oṃvajrapuṣpeoṃ
-T18n0862_p0192c11║oṃvajradhupeaḥ
-T18n0862_p0192c12║oṃvajralokedī
-T18n0862_p0192c13║oṃvajrodakaṭha
-T18n0862_p0192c14║oṃmahājvālahūṃ
-T18n0862_p0192c15║samayastvaṃ
-T18n0862_p0192c16║samayahūṃ
-T18n0862_p0192c17║oṃvajroveśaaḥ
-T18n0862_p0192c18║oṃpraticavajrahoḥ
-T18n0862_p0192c19║oṃtiṣṭavajradṛphomebhavaśaśvatumibha
+T18n0862_p0192c09║（三）oṃvajragaddhegaḥ
+T18n0862_p0192c10║（四）oṃvajrapuṣpeoṃ
+T18n0862_p0192c11║（五）oṃvajradhupeaḥ
+T18n0862_p0192c12║（六）oṃvajralokedī
+T18n0862_p0192c13║（七）oṃvajrodakaṭha
+T18n0862_p0192c14║（八）oṃmahājvālahūṃ
+T18n0862_p0192c15║（九）samayastvaṃ
+T18n0862_p0192c16║（一〇）samayahūṃ
+T18n0862_p0192c17║（一一）oṃvajroveśaaḥ
+T18n0862_p0192c18║（一二）oṃpraticavajrahoḥ
+T18n0862_p0192c19║（一三）oṃtiṣṭavajradṛphomebhavaśaśvatumibha
 T18n0862_p0192c20║vahṛdayaṃmeadhiṣṭasarvasiddhiśamepraye
 T18n0862_p0192c21║cahūṃhahahahahoḥ
-T18n0862_p0192c22║oṃvajrasatvasvayaṃtedyecakṣudghaṭanatpa
+T18n0862_p0192c22║（一四）oṃvajrasatvasvayaṃtedyecakṣudghaṭanatpa
 T18n0862_p0192c23║rodghaṭayatisarvasukṣuvajracakṣusunuta
 T18n0862_p0192c24║rāhevajrapaca
-T18n0862_p0193a01║oṃvajrasatvābhiṣiṃcahūṃ　oṃvajraratnā
+T18n0862_p0193a01║（一五）oṃvajrasatvābhiṣiṃcahūṃ　oṃvajraratnā
 T18n0862_p0193a02║bhiṣiṃcatāḥ　oṃvajrapadmābhiṣiṃcahrīḥ　oṃ
 T18n0862_p0193a03║vajrakarmmābhiṣiṃcaaḥ
-T18n0862_p0193a04║oṃvajradhipativetvābhiṣiṃcamitiṣṭava
+T18n0862_p0193a04║（一六）oṃvajradhipativetvābhiṣiṃcamitiṣṭava
 T18n0862_p0193a05║jrasamayestvaṃ
-T18n0862_p0193a06║oṃvajrasatvābhiṣicamivajranamābhiṣe
+T18n0862_p0193a06║（一七）oṃvajrasatvābhiṣicamivajranamābhiṣe
 T18n0862_p0193a07║katahevajranamā
-T18n0862_p0193a08║oṃsarvatathāgatasiddhivajrasamayati
+T18n0862_p0193a08║（一八）oṃsarvatathāgatasiddhivajrasamayati
 T18n0862_p0193a09║ṣṭa　eṣatvāṃdharayamivajrasatvahihihi
 T18n0862_p0193a10║hihūṃ

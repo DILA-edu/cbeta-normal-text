@@ -364,7 +364,7 @@ T10n0299_p0892c03║dhi　sa　tvā　ya　ma　hā　sa　tvā　
 T10n0299_p0892c04║地　薩　怛嚩(二合、引)　野　麼　賀(引)　薩　怛嚩(二合、引)　
 T10n0299_p0892c05║ya　sa　hā　kā　ru　ṇi　kā　ya　ta　
 T10n0299_p0892c06║野　麼　賀(引)　迦(引)　嚕　抳　迦(引)　野　怛　
-T10n0299_p0892c07║dya　thā　oṃ　va　ra　ṭi　va　ra　
+T10n0299_p0892c07║dya　thā　om̐　va　ra　ṭi　va　ra　
 T10n0299_p0892c08║儞也(二合)　他(引)　唵(引)　婆(引)　囉　胝(引)　婆　囉　
 T10n0299_p0892c09║ṭi　va　ra　va　ra　ti　sā　hā　
 T10n0299_p0892c10║胝(引)　婆　囉　婆　冷　帝　薩嚩(二合、引)　賀(引)」　

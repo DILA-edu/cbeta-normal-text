@@ -77,16 +77,16 @@ T19n0944Bp0103c09║kanaka　prabhalocanāḥ　vajratuṇḍī
 T19n0944Bp0103c10║ca　śvetācakamalākṣa　śaśiprabhā
 T19n0944Bp0103c11║　ityetemudrāgaṇaḥ　sarverākṣāṃ
 T19n0944Bp0103c12║kurvvantu　mamasya　oṃ　ṛṣigaṇa
-T19n0944Bp0103c13║praśasta　tathāgatoṣṇīṣa　huṃ　bhrūṃ
-T19n0944Bp0103c14║　jambhana　hūṃbhrūṃ　stambhana　hūṃbhrūṃ
-T19n0944Bp0103c15║　bohānaḥ　hūṃbhrūṃ　mathāna　hūṃbhrūṃ
-T19n0944Bp0103c16║　paravidyā　sambhakṣaṇakara　hūṃ
+T19n0944Bp0103c13║praśasta　tathāgatoṣṇīṣa　hum̐　bhrūṃ
+T19n0944Bp0103c14║　jambhana　hūm̐bhrūṃ　stambhana　hūm̐bhrūṃ
+T19n0944Bp0103c15║　bohānaḥ　hūm̐bhrūṃ　mathāna　hūm̐bhrūṃ
+T19n0944Bp0103c16║　paravidyā　sambhakṣaṇakara　hūm̐
 T19n0944Bp0103c17║bhrūṃ　sarvaduṣṭānāṃ　stambhanakara
-T19n0944Bp0103c18║hūṃbhrūṃ　sarvayakṣarākṣasagrahāṇāṃ
-T19n0944Bp0103c19║vidhvaṃsanakara　hūṃbhrūṃ　caturāśī
+T19n0944Bp0103c18║hūm̐bhrūṃ　sarvayakṣarākṣasagrahāṇāṃ
+T19n0944Bp0103c19║vidhvaṃsanakara　hūm̐bhrūṃ　caturāśī
 T19n0944Bp0103c20║tīnāṃ　grahasahasrāṇāṃ　vināśana
-T19n0944Bp0103c21║kara　hūṃbhrūṃ　aṣṭaviṃśatīnāṃ　na
-T19n0944Bp0103c22║kṣatrānāṃ　prasādanakara　hūṃbhrūṃ
+T19n0944Bp0103c21║kara　hūm̐bhrūṃ　aṣṭaviṃśatīnāṃ　na
+T19n0944Bp0103c22║kṣatrānāṃ　prasādanakara　hūm̐bhrūṃ
 T19n0944Bp0103c23║aṣṭānāṃ　mahagrahāṇāṃ　vidhvaṃsana
 T19n0944Bp0103c24║kara　rakṣarakṣa　māṃ　bhagavāṃsta
 T19n0944Bp0103c25║thāgatoṣṇīṣa　mahāpratyuṅgire　ma
@@ -126,7 +126,7 @@ T19n0944Bp0104a29║ndayāmikīrayāmi　jayakaramadhu
 T19n0944Bp0104a30║kara　sarvārtha　sādhana　kṛtāṃvidyāṃ
 T19n0944Bp0104b01║cchindayāmikīlayāmi　caturbhaginī
 T19n0944Bp0104b02║　kṛtāṃvidyāṃcchindayāmikīrayāmi
-T19n0944Bp0104b03║bhṛṃgiriṭika　nandikeśvara　gaṇa
+T19n0944Bp0104b03║bhṛm̐giriṭika　nandikeśvara　gaṇa
 T19n0944Bp0104b04║pati　saheya　kṛtāṃvidyāṃcchindayā
 T19n0944Bp0104b05║mikīlayāmi　nagnaśramaṇa　kṛtāṃ
 T19n0944Bp0104b06║vidyāṃcchindayāmikīlayāmi　arhānta
@@ -142,7 +142,7 @@ T19n0944Bp0104b15║vāṃsitātapatra　namostute　asi
 T19n0944Bp0104b16║tānalārkaḥ　prabhasphuṭavikasitāta
 T19n0944Bp0104b17║patreḥ　jvalajvala　dhakadhaka　vi
 T19n0944Bp0104b18║dhakavidhaka　daradara　vidara
-T19n0944Bp0104b19║vidara　cchindacchinda　bhindabhinda　hūṃ
+T19n0944Bp0104b19║vidara　cchindacchinda　bhindabhinda　hūm̐
 T19n0944Bp0104b20║hūṃ　phaṭ　phaṭ　svāhā　hehe　pha
 T19n0944Bp0104b21║ṭ　amoghayā　phaṭ　apratiha
 T19n0944Bp0104b22║tāya　phaṭ　varapradāya　phaṭ
@@ -229,9 +229,9 @@ T19n0944Bp0105b12║　bandhaṃ　karomi　tejo　bandhaṃ
 T19n0944Bp0105b13║karomi　hastā　bandhaṃ　karomi
 T19n0944Bp0105b14║pāda　bandhaṃ　karomi　sarvāṅgapra
 T19n0944Bp0105b15║tyuṅga　bandhaṃ　karomi　tadyathā
-T19n0944Bp0105b16║oṃ　anale　anale　viśada
+T19n0944Bp0105b16║om̐　anale　anale　viśada
 T19n0944Bp0105b17║viśada　bandhabandha　bandhanibandha
-T19n0944Bp0105b18║ni　vairavajrapāṇi　phaṭ　hūṃ
+T19n0944Bp0105b18║ni　vairavajrapāṇi　phaṭ　hūm̐
 T19n0944Bp0105b19║bhrūṃ　phaṭ　svāhā　namostathāgatā
 T19n0944Bp0105b20║ya　sugatāyārhate　samyaksaṃbuddhā
 T19n0944Bp0105b21║ya　siddhyaṃtu　vantrapadā　svāhā

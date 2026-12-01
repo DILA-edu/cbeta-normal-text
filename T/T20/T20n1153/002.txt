@@ -1099,13 +1099,13 @@ T20n1153_p0636b12║oṃ　amṛtavare　vara◇　prava
 T20n1153_p0636b13║ra　viśuddhe　hūṃhūṃ　phaṭ◇　svā
 T20n1153_p0636b14║hā
 T20n1153_p0636b15║oṃ　amṛtavilokini　garbhasuṃra
-T20n1153_p0636b16║kṣaṇi　ākarṣaṇi　hūṃhūṃ　phaṭū◇
+T20n1153_p0636b16║kṣaṇi　ākarṣaṇi　hūm̐hūm̐　phaṭū◇
 T20n1153_p0636b17║　svāhā
 T20n1153_p0636b18║oṃ　vimale　gayavare　amṛte
-T20n1153_p0636b19║　hūṃhūṃ　hūṃhūṃ　phaṭphaṭphaṭpha
+T20n1153_p0636b19║　hūṃhūṃ　hūm̐hūm̐　phaṭphaṭphaṭpha
 T20n1153_p0636b20║ṭ　svāhā
 T20n1153_p0636b21║oṃ　bhara◇saṃbhara◇indriya　viśu
-T20n1153_p0636b22║dhani　hūṃhūṃrurucale　svāhā
+T20n1153_p0636b22║dhani　hūm̐hūm̐rurucale　svāhā
 T20n1153_p0636b23║namobuddhāya　namodharmāya　na
 T20n1153_p0636b24║maḥsaṃśāya　namobhāgavate　śākya
 T20n1153_p0636b25║munaye　mahākāruṇikāya　tathā
@@ -1178,5 +1178,5 @@ T20n1153_p0637b04║jaya　vipula　vimale　svāhā
 T20n1153_p0637b05║sarvatathāgatādhiṣṭanapurti　svāhā
 T20n1153_p0637b06║　oṃ　bhuri◇　vajravati　tathā
 T20n1153_p0637b07║gata　hṛdaya　puraṇi　saṃdhāra
-T20n1153_p0637b08║ṇi　vala◇　jayavidye　hūṃhūṃ
+T20n1153_p0637b08║ṇi　vala◇　jayavidye　hūm̐hūm̐
 T20n1153_p0637b09║phaṭ◇　svāhā
